@@ -1,4 +1,4 @@
-# Playwrihgt-Basic
+# Playwright-Basic
 
 Basic Playwright CDP (Chrome DevTools Protocol) test runner. Connects Playwright to a real Chrome instance over CDP, attaches the Playwright browser extension, runs an action CLI, and detaches cleanly.
 
